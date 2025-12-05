@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+.env
+.env.local
+*.log
+*.zip
+*.tar.gz
+*.bak
+*.swp
+.idea/
+.vscode/
+build/
+dist/
